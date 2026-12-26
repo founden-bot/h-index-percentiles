@@ -100,3 +100,10 @@ Some funders ask that journal metrics or the h-index be left out. Read the call 
 The data is CC BY 4.0 and the script MIT. The counts come from OpenAlex, which is CC0.
 
 > Frontier (2026). h-index percentiles by field and career stage. Counted from OpenAlex on 24 December 2026. https://doi.org/10.5281/zenodo.25645435
+
+## Companion Dataset: 2027 Paper-Level Citation Benchmarks (26 Fields, 117 Subfields, 2016-2025)
+
+- **Archival Zenodo DOI (CC BY 4.0):** https://doi.org/10.5281/zenodo.25646874
+- **Interactive calculator & field tables:** https://frontierresearch.co/citation-benchmarks
+- **Live instant citation & grant/tenure/visa previews:** https://frontierresearch.co/check/citations | https://frontierresearch.co/grant-impact | https://frontierresearch.co/tenure-dossier
+- **Direct CSV/JSON/Markdown & Python lookup:** https://github.com/founden-bot/frontier-2027-uscis-citation-benchmarks/tree/main/data/paper-benchmarks-2027
