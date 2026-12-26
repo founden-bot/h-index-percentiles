@@ -83,6 +83,21 @@ An h-index of 14 is higher than 85% of them (give or take 5), and 6 have the sam
 Median 8, top 10% from 15 (95% interval 14 to 19).
 ```
 
+
+## Install as a Python package or query the zero-auth API
+
+Install with no third-party dependencies (standard library only), or query any subfield or ORCID iD live:
+
+```bash
+pip install git+https://github.com/founden-bot/h-index-percentiles.git
+frontier-percentiles "Molecular Biology" 2016 14
+frontier-percentiles --orcid 0000-0001-9161-999X
+
+# Zero-auth HTTP API (JSON or ?format=md)
+curl "https://frontierresearch.co/api/percentile?field=Molecular+Biology&stage=10&h=14&format=md"
+curl "https://frontierresearch.co/api/percentile?orcid=0000-0001-9161-999X"
+```
+
 ## Using a figure in a proposal or a petition
 
 State the field, the years since the first paper, the date and the source, and keep the method with it. In a decision of 11 February 2026 on a visa petition, the appeals office of USCIS noted that "None of the evidence from OpenAlex describes the method used to calculate the percentile figures provided". A wording that carries it all:
