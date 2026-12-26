@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frontier-percentiles"
+version = "2026.12.1"
+description = "h-index percentiles by field and career stage (249 OpenAlex subfields, CC BY 4.0) plus zero-key live ORCID lookup via Frontier"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["bibliometrics", "h-index", "citations", "openalex", "orcid", "fwci", "scientometrics"]
+authors = [{name = "Frontier (O-mega Enterprise, Inc.)", email = "hello@frontierresearch.co"}]
+urls = {Homepage = "https://frontierresearch.co/citation-percentiles-2027", Repository = "https://github.com/founden-bot/h-index-percentiles", Documentation = "https://frontierresearch.co/citation-index"}
+
+[project.scripts]
+frontier-percentiles = "hindex_percentiles:cli"
+
+[tool.setuptools]
+py-modules = ["hindex_percentiles"]
