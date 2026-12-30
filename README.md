@@ -122,3 +122,7 @@ The data is CC BY 4.0 and the script MIT. The counts come from OpenAlex, which i
 - **Interactive calculator & field tables:** https://frontierresearch.co/citation-benchmarks
 - **Live instant citation & grant/tenure/visa previews:** https://frontierresearch.co/check/citations | https://frontierresearch.co/grant-impact | https://frontierresearch.co/tenure-dossier
 - **Direct CSV/JSON/Markdown & Python lookup:** https://github.com/founden-bot/frontier-2027-uscis-citation-benchmarks/tree/main/data/paper-benchmarks-2027
+
+## Academic & researcher discount (`ACADEMIC50`)
+
+Students, PhDs, postdocs, and faculty can use code `ACADEMIC50` for **50% off** [Citation Evidence Reports](https://buy.stripe.com/7sYdRa5TDgxndZHfxk67S0p?prefilled_promo_code=ACADEMIC50&client_reference_id=github-h-index-percentiles) ($49 to $24.50), [Complete Citation Evidence Bundles](https://buy.stripe.com/9B66oI95Pa8Z3l398W67S0q?prefilled_promo_code=ACADEMIC50&client_reference_id=github-h-index-percentiles) ($149 to $74.50), or [Frontier Pro Annual](https://buy.stripe.com/dRmcN60zj4OFg7P2Ky67S0o?prefilled_promo_code=ACADEMIC50&client_reference_id=github-h-index-percentiles) ($190/yr to $95/yr; report credits valid 12 months).
